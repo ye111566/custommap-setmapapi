@@ -1,3 +1,4 @@
+
 # CustomMap下载与文档
 
 **(add setmap api)**
@@ -22,18 +23,18 @@
 
 | LeviLamina版本 | BDS版本 | custommap版本 | 下载 |
 | --- | --- | --- | --- |
-| 26.60 | 26.60 | 26.60.0 | [下载](https://pan.qxymc.top/download/CustomMap_for_levilamina26.60.zip) |
-| 26.51 | 26.51 | 26.51.1 | [下载](https://pan.qxymc.top/download/CustomMap_for_levilamina26.51.zip) |
-| 26.20 | 26.20 | 1.4.1 | [下载](https://pan.qxymc.top/download/CustomMap_for_levilamina26.20.zip) |
-| 26.10 | 26.10 | 1.4.0 | [下载](https://pan.qxymc.top/download/CustomMap_for_levilamina26.10.zip) |
-| 1.9 | 1.21.130 | 1.3.13 | [下载](https://pan.qxymc.top/download/CustomMap_for_levilamina1.9.zip) |
-| 1.7 | 1.21.120 / 124 | 1.3.12 | [下载](https://pan.qxymc.top/download/CustomMap_for_levilamina1.7.zip) |
-| 1.6 | 1.21.110 | 1.3.11 | [下载](https://pan.qxymc.top/download/CustomMap_for_levilamina1.6.zip) |
-| 1.5 | 1.21.100 | 1.3.10 | [下载](https://pan.qxymc.top/download/CustomMap_for_levilamina1.5.zip) |
-| 1.4 | 1.21.90 | 1.3.9 | [下载](https://pan.qxymc.top/download/CustomMap_for_levilamina1.4.zip) |
-| 1.3 | 1.21.80 | 1.3.8 | [下载](https://pan.qxymc.top/download/CustomMap_for_levilamina1.3.zip) |
-| 1.2 | 1.21.70 | 1.3.7 | [下载](https://pan.qxymc.top/download/CustomMap_for_levilamina1.2.zip) |
-| 1.1 | 1.21.60 | 1.3.6 | [下载](https://pan.qxymc.top/download/CustomMap_for_levilamina1.1.zip) |
+| 26.60 | 26.60 | 26.60.0 | [下载](https://github.com/ye111566/custommap-setmapapi/releases/tag/v1.0.0) |
+| 26.51 | 26.51 | 26.51.1 | [下载](https://github.com/ye111566/custommap-setmapapi/releases/tag/v1.0.0) |
+| 26.20 | 26.20 | 1.4.1 | [下载](https://github.com/ye111566/custommap-setmapapi/releases/tag/v1.0.0) |
+| 26.10 | 26.10 | 1.4.0 | [下载](https://github.com/ye111566/custommap-setmapapi/releases/tag/v1.0.0) |
+| 1.9 | 1.21.130 | 1.3.13 | [下载](https://github.com/ye111566/custommap-setmapapi/releases/tag/v1.0.0) |
+| 1.7 | 1.21.120 / 124 | 1.3.12 | [下载](https://github.com/ye111566/custommap-setmapapi/releases/tag/v1.0.0) |
+| 1.6 | 1.21.110 | 1.3.11 | [下载](https://github.com/ye111566/custommap-setmapapi/releases/tag/v1.0.0) |
+| 1.5 | 1.21.100 | 1.3.10 | [下载](https://github.com/ye111566/custommap-setmapapi/releases/tag/v1.0.0) |
+| 1.4 | 1.21.90 | 1.3.9 | [下载](https://github.com/ye111566/custommap-setmapapi/releases/tag/v1.0.0) |
+| 1.3 | 1.21.80 | 1.3.8 | [下载](https://github.com/ye111566/custommap-setmapapi/releases/tag/v1.0.0) |
+| 1.2 | 1.21.70 | 1.3.7 | [下载](https://github.com/ye111566/custommap-setmapapi/releases/tag/v1.0.0) |
+| 1.1 | 1.21.60 | 1.3.6 | [下载](https://github.com/ye111566/custommap-setmapapi/releases/tag/v1.0.0) |
 
 ---
 
@@ -298,4 +299,3 @@ log(`当前地图总数: ${maps.length}`);
 ```
 
 ---
-
